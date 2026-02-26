@@ -1,0 +1,124 @@
+.navbar {
+    background: white;
+    border-bottom: 1px solid var(--gray-200);
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar-logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+.navbar-search {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar-search-mobile {
+    display: none;
+}
+
+.navbar-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: var(--gray-700);
+    cursor: pointer;
+    padding: 6px;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: var(--gray-600);
+    transition: all 0.2s;
+    font-size: 16px;
+}
+
+.navbar-icon:hover {
+    background: var(--gray-100);
+    color: var(--primary);
+}
+
+.navbar-label {
+    display: none;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .navbar-search {
+        display: none;
+    }
+
+    .navbar-search-mobile {
+        display: block;
+        padding: 8px 0;
+        border-top: 1px solid var(--gray-100);
+    }
+
+    .navbar-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .navbar-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 16px 20px;
+        gap: 8px;
+        border-bottom: 1px solid var(--gray-200);
+        box-shadow: var(--shadow-md);
+        z-index: 99;
+    }
+
+    .navbar-links.open {
+        display: flex;
+    }
+
+    .navbar-icon {
+        width: 100%;
+        height: auto;
+        border-radius: var(--radius);
+        padding: 10px 14px;
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    .navbar-label {
+        display: inline;
+        font-size: 14px;
+    }
+
+    .navbar-links .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
